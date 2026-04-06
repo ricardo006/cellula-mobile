@@ -28,9 +28,9 @@ export default function AuthWelcomeScreen() {
                         <Text style={styles.btnSecondaryText}>Criar conta</Text>
                     </TouchableOpacity>
 
-                    <TouchableOpacity style={styles.btnGhost} onPress={() => router.push('/visitor/search')}>
-                        <Ionicons name="search-outline" size={18} color={colors.textSecondary} style={{ marginRight: 8 }} />
-                        <Text style={styles.btnGhostText}>Sou visitante — buscar células</Text>
+                    <TouchableOpacity style={styles.btnGhost} onPress={() => router.push('/visitor/feed')}>
+                        <Ionicons name="eye-outline" size={18} color={colors.textSecondary} style={{ marginRight: 8 }} />
+                        <Text style={styles.btnGhostText}>Visitante</Text>
                     </TouchableOpacity>
                 </View>
             </View>
@@ -49,6 +49,6 @@ const styles = StyleSheet.create({
     btnPrimaryText: { color: '#fff', fontSize: 16, fontWeight: '700' },
     btnSecondary: { backgroundColor: colors.secondary, paddingVertical: 16, borderRadius: 14, alignItems: 'center' },
     btnSecondaryText: { color: '#fff', fontSize: 16, fontWeight: '700' },
-    btnGhost: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', paddingVertical: 14 },
+    btnGhost: { backgroundColor: '#eaf0f7', borderRadius: 14, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', paddingVertical: 14 },
     btnGhostText: { color: colors.textSecondary, fontSize: 14 },
 });
