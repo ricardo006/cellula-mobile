@@ -1,24 +1,22 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
 import { Stack } from 'expo-router';
-import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
-
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
 
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
-
-  return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
-  );
+    return (
+        <Stack>
+            <Stack.Screen name="index" options={{ headerShown: false }} />
+            <Stack.Screen name="welcome" options={{ headerShown: false }} />
+            <Stack.Screen name="auth/welcome" options={{ headerShown: false }} />
+            <Stack.Screen name="auth/login" options={{ headerShown: false }} />
+            <Stack.Screen name="auth/register" options={{ headerShown: false }} />
+            <Stack.Screen name="auth/verify-email" options={{ headerShown: false }} />
+            <Stack.Screen name="visitor/search" options={{ headerShown: false }} />
+            <Stack.Screen name="leader" options={{ headerShown: false }} />
+            <Stack.Screen name="member/home" options={{ headerShown: false }} />
+            <Stack.Screen name="pastor/dashboard" options={{ headerShown: false }} />
+            <Stack.Screen name="disciple/home" options={{ headerShown: false }} />
+            <Stack.Screen name="cell/[id]" options={{ headerShown: false }} />
+            <Stack.Screen name="cell/[id]/funcoes" options={{ headerShown: false }} />
+            <Stack.Screen name="plan/selection" options={{ headerShown: false }} />
+        </Stack>
+    );
 }
